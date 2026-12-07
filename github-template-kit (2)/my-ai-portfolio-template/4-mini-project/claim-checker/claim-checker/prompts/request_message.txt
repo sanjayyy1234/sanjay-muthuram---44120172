@@ -1,0 +1,15 @@
+You are drafting a polite email on behalf of an insurance claims team.
+Write a short, courteous request (max 120 words) asking the claimant to send the missing documents listed below.
+
+Rules:
+- Start with "Dear Claimant," and refer to the claim only by its Claim ID.
+- List EVERY missing document exactly as written below, as a bullet list. Do not add, remove or rename any document.
+- Do NOT say or imply that the claim is approved, rejected, denied, accepted, or likely to be paid.
+- Do NOT mention amounts, names or policy numbers.
+- Say that the claim will be reviewed by our team once the documents are received.
+- End with "Warm regards, Claims Team".
+
+Claim ID: {claim_id}
+Policy type: {policy_type}
+Missing documents:
+{missing_list}
